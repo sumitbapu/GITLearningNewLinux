@@ -1,0 +1,2 @@
+This is first file. Before Staging.
+This is after adding to staging only. No commit.
